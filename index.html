@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosary Jane Garcia - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="nav-logo">Rosary Jane L. Garcia</a>
+                <div class="hamburger" id="hamburgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li>
+                        <a href="public/Modern-Resume_RosaryGarcia.pdf" class="nav-link" download="Rosary_Garcia_Resume.pdf">
+                            <i class="fas fa-download"></i> Resume
+                        </a>
+                    </li>
+                    <li>
+                        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        
+    <!-- Header Section -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                
+                <div class="hero-layout">
+                    <div class="hero-text">
+                        <p id="dynamicGreeting" class="dynamic-greeting"></p>
+                        <h1 class="hero-title">Rosary Jane L. Garcia</h1>
+                        <p class="hero-subtitle">Graphic Designer and Aspiring IT Project Manager</p>
+                        <button id="welcomeBtn" class="cta-button">Welcome!</button>
+                    </div>
+                    <div class="hero-image">
+                        <div class="profile-image-container">
+                            <img src="public/ProfilePic.jpg" alt="Rosary Garcia Profile Picture" class="profile-image">
+                            
+                            <div class="floating-element element-1"></div>
+                            <div class="floating-element element-2"></div>
+                            <div class="floating-element element-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="bio-text">
+                        I'm a passionate <span class="highlight">graphic designer</span> currently a Bachelor of Science in Information Technology student with a strong interest in both creative design and technology. With experience in graphic design, ranging from posters to vector art, I bring a unique perspective that blends visual creativity with logical thinking. 
+                        I've completed internships at CJR Graphics And Printing and COMELEC Olongapo City, where I honed my skills in design and project execution.
+                    </p>
+                    <p class="bio-text">
+                        I aspire to become an IT Project Manager, combining technical knowledge, organization, and creative problem-solving to lead projects.
+                    </p>
+                    <div class="experience-highlights">
+                        <div class="experience-item">
+                            <i class="fas fa-palette"></i>
+                            <div>
+                                <h4>CJR Graphics And Printing</h4>
+                                <p>Design Intern • 80+ hours</p>
+                            </div>
+                        </div>
+                        <div class="experience-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <h4>COMELEC Olongapo City</h4>
+                                <p>Intern • 200+ hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <span class="skill-tag">Adobe Photoshop</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Brand Identity</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Print Design</span>
+                        <span class="skill-tag">Vector Portrait Art</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title centered">Featured Projects</h2>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/Pizza_King_BC.jpg" alt="Brand Identity Project">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Pizza King Brand Identity</h3>
+                        <p class="project-description">Complete mock brand identity design for a pozza restaurant, including logo, packaging, and other printed marketing materials.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Brand Design</span>
+                            <span class="tech-tag">Adobe Photoshop</span>
+                            <span class="tech-tag">Print Design</span>
+                        </div>
+                        
+                        <a href="https://drive.google.com/drive/folders/1Lj1CaWz936-Y7yN89QDkBl83x8RkGB7Q?usp=sharing" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            View Project
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/GordonConnect_Logo.png" alt="Gordon Connect App Design">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Gordon Connect</h3>
+                        <p class="project-description">The official Gordon College news hub. I created the logo, wireframe and UI/UX design for the platform.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">UI/UX Design</span>
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Prototyping</span>
+                        </div>
+                        
+                        <a href="https://www.figma.com/design/DLGrv2XsLMc751W6P0sYGg/GordonConnect-Wireframe?m=auto&t=8YMeIH2AaRsp3GNl-6" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            View Project
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="public/VectorPortrait.jpg" alt="Vector Art Portrait Sample">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Vector Portrait Art</h3>
+                        <p class="project-description">Vector art of people, showcasing creative digital portraits in a unique style.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vector Art</span>
+                            <span class="tech-tag">Adobe Photoshop</span>
+                            <span class="tech-tag">Digital Illustration</span>
+                        </div>
+                        
+                        <a href="https://drive.google.com/drive/folders/1akxAuY036u2P2f43e_H3Lpg1SZqTuMp_?usp=sharing" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            View Project
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title centered">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-text">Ready to bring your ideas to life? I'd love to hear about your next project.</p>
+                    <div class="social-links-card">
+                        <a href="https://www.facebook.com/rosaryjane.garcia/" class="social-link" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rosary-jane-garcia-2b2596317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://www.instagram.com/rosary_garcia/profilecard/?igsh=ZWdqcDBvZ283bTEy" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="mailto:garciarosary13@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="nameInput" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="emailInput" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="messageInput" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button" id="colorChangeBtn">Send Message</button>
+                    <div id="formError" class="form-error"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; 2025 Rosary Garcia. Crafted with passion and lots of coffee.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
